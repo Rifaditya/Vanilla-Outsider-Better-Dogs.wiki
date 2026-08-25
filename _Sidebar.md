@@ -5,6 +5,29 @@
 
 ---
 
+<details>
+<summary><b>🇮🇩 Bahasa Indonesia (Indonesian)</b></summary>
+
+* [[🏠 Beranda Utama|id_id-Home]]
+* [[🗺️ Matriks Versi|id_id-Version-Compatibility]]
+* [[🐺 Kepribadian Serigala|id_id-Wolf-Personalities]]
+* [[🛡️ Mode Penjaga|id_id-Guard-Mode-and-Sentinels]]
+* [[🧬 Pembiakan & Genetika|id_id-Breeding-and-Genetics]]
+* [[🌲 Kawanan Liar & Wilayah|id_id-Wild-Packs-and-Territoriality]]
+* [[⚙️ GameRules & Pengaturan|id_id-GameRules]]
+* [[💻 Perintah Brigadier|id_id-Commands]]
+* [[📯 Terompet Kambing|id_id-Goat-Horns-and-Tactical-Commands]]
+* [[🍖 Makanan & Hadiah Pagi|id_id-Ground-Feeding-and-Favorite-Treats]]
+* [[🛒 Naik Kereta Tambang|id_id-Dog-Riding-and-Vehicles]]
+* [[📜 Sistem Adopsi|id_id-Adoption-System]]
+* [[📊 Tampilan HUD & Status|id_id-HUD-and-Diagnostics]]
+* [[🏆 Kemajuan (Advancements)|id_id-Advancements]]
+* [[🎨 Layar Konfigurasi GUI|id_id-Configuration]]
+
+</details>
+
+---
+
 #### 🏛️ MC 1.20.1 Wiki
 * [[1.20.1 Portal|1.20.1-Home]]
 * [[Personalities|1.20.1-Wolf-Personalities]]
@@ -74,3 +97,7 @@
 * [[Commands|26.3-Commands]]
 * [[Setup & Build|26.3-Developer-Setup-and-Building]]
 * [[Architecture & Mixins|26.3-Architecture-and-Mixins]]
+
+---
+
+<sub>Author: **Dasik (Rifaditya)** | License: **GPL-3.0**</sub>
