@@ -1,6 +1,6 @@
 # 🐺 Vanilla Outsider: Better Dogs
 
-🌐 **Bahasa / Languages**: [[🇺🇸 English|Home]] | [[🇮🇩 Bahasa Indonesia|id_id-Home]]
+🌐 **Bahasa / Languages**: [🇺🇸 English|Home]] | [[🇨🇳 简体中文|zh_cn-Home]] | [[🇭🇰 繁體中文|zh_tw-Home]] | [[🇷🇺 Русский|ru_ru-Home]] | [[🇪🇸 Español|es_es-Home]] | [[🇩🇪 Deutsch|de_de-Home]] | [[🇫🇷 Français|fr_fr-Home]] | [[🇧🇷 Português|pt_br-Home]] | [[🇯🇵 日本語|ja_jp-Home]] | [[🇮🇩 Bahasa Indonesia|id_id-Home]] | [[🇰🇷 한국어|ko_kr-Home]]
 
 [![Minecraft Multi-Era](https://img.shields.io/badge/Minecraft-1.20.1%20%7C%201.21.x%20%7C%2026.x-brightgreen.svg)](https://minecraft.net)
 [![Fabric Loader](https://img.shields.io/badge/Fabric-0.15.0+-blue.svg)](https://fabricmc.net)
