@@ -43,6 +43,9 @@ If you have **Litematica** installed:
 
 By default, dogs can board standard passenger vehicles (Boats, Chest Boats, Minecarts, Horses, Camels) and seat blocks (Stairs, Chairs). Enabling `/gamerule betterdogs:bd_allow_unrestricted_dog_riding true` permits commanding dogs to mount any entity, including custom mob mounts!
 
+> [!TIP]
+> ☕ **Bring your pack on long expeditions:** Transporting your canine companions in boats, minecarts, or custom mounts makes exploration adventures far more enjoyable than leaving them sitting at home. If this boarding system makes travel fun, supporting my independent development on [Ko-fi](https://ko-fi.com/dasikigaijin) keeps my modding active!
+
 ---
 
 *Back to [[Home]] | View [[Adoption System|Adoption-System]]*

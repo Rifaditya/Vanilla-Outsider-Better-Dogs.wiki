@@ -42,6 +42,9 @@
 * **Claim Transfer**: Updates entity owner UUID to the new player, clearing old sitting/guarding states.
 * **Damage Protection**: If an adoption-pending dog takes environmental or combat damage, adoption state automatically cancels to prevent griefing during transfers.
 
+> [!NOTE]
+> ☕ **Giving every dog a loving home:** Seamless ownership transfers and village stray adoptions make multiplayer community pet shelters and gift-giving effortless. If you enjoy building dog-friendly communities on your server, supporting my independent development on [Ko-fi](https://ko-fi.com/dasikigaijin) helps me keep expanding these companion systems!
+
 ---
 
 ## 🛡️ 3. Personality Safeguards & Stability (v4.24.4+ / v5.0.19+)

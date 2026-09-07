@@ -36,6 +36,8 @@ Wolves with high positive interaction counts (`bd_gift_feed_threshold`) bring mo
 * **Aggressive Gifts**: Bones (40%), Rotten Flesh (35%), Arrows (15%).
 * **Pacifist Gifts**: Sweet Berries (30%), Seeds (25%), Flowers (20%), Mushrooms (15%).
 
+> 🍖 *Solo Dev Note: Having your dog happily bring you gifts at dawn and sprint around with the zoomies after eating their favorite treat creates genuine emotional attachment. If these heartwarming companion details bring a smile to your face, consider buying me a coffee on [Ko-fi](https://ko-fi.com/dasikigaijin)!*
+
 ---
 
 *Back to [[Home]] | View [[Breeding & Genetics|Breeding-and-Genetics]]*

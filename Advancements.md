@@ -45,6 +45,9 @@
 | **Looking for a Home** | Task | `minecraft:paper` | Place one of your tamed dogs up for adoption using a piece of Paper while sneaking (`betterdogs:put_up_for_adoption`). | Husbandry Root |
 | **Self-Service** | Task | `minecraft:cooked_beef` | Let an injured tamed dog heal itself by automatically consuming meat dropped on the ground (`betterdogs:self_service`). | Husbandry Root |
 
+> [!TIP]
+> ☕ **Rewarding companion milestones naturally:** Designing meaningful advancements like "Puppy Rain" and "A Fresh Start" without spamming arbitrary toast popups celebrates your survival achievements organically. If you love hunting down these achievements, stopping by my [Ko-fi](https://ko-fi.com/dasikigaijin) helps support future content!
+
 ---
 
 ## 🛠️ Trigger Types & Technical Criteria

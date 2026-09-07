@@ -63,6 +63,9 @@ The mod injects non-intrusive hooks into vanilla Minecraft classes to expand wol
 | `WolfSocialMixin` | `net.minecraft.world.entity.animal.Wolf` | Implements territorial rivalry, pack wars, and group howl triggers. |
 | `WolfSpawnMixin` | `net.minecraft.world.entity.animal.Wolf` | Assigns random personality traits and scale factors upon initial spawn. |
 
+> [!TIP]
+> ☕ **Surgical Mixin architecture with zero overwrite baggage:** By injecting non-intrusively into vanilla AI goal selectors and bounding box calculations, Better Dogs preserves flawless compatibility with other mob overhaul mods. If you appreciate clean bytecode engineering, considering supporting my work on [Ko-fi](https://ko-fi.com/dasikigaijin)!
+
 ---
 
 ## ⚡ Thread Safety & Performance Constraints

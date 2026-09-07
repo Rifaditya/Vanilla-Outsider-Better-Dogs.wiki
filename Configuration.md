@@ -26,6 +26,8 @@
 > [!WARNING]
 > **Global Configuration File Warning**: Modifying `config/betterdogs.json` on disk or via the main menu GUI **only sets default values for newly created worlds**. To change settings in an existing singleplayer world or multiplayer server, modify rules via `/gamerule betterdogs:<rule> <value>` or the in-game command suite `/betterdogs set <rule> <value>`.
 
+> ☕ *Solo Dev Note: Maintaining a dual-layer config system that guarantees 100% server authority without desyncing client menus took significant architectural refinement. If you appreciate clean, robust configuration hygiene, tossing a tip on [Ko-fi](https://ko-fi.com/dasikigaijin) keeps my solo design engine going!*
+
 ---
 
 ## 🎨 Client GUI Integration (ModMenu & YACL v3)

@@ -42,6 +42,9 @@ When Guard Mode is activated, the wolf's current position is recorded as its **G
 2. **Normal Guard**: Anchors strictly at post (0 block wander). Defends post against approaching threats.
 3. **Pacifist Guard**: Wanders within 3 blocks of post. Emits a soothing aura every 20 ticks (1 second) applying **Regeneration I** and **Resistance I** to the owner.
 
+> [!TIP]
+> ☕ **Protect your base with intelligent sentinels:** Giving tamed dogs stationary anchor posts and defensive patrol AI turns them into true homestead guardians rather than stationary sit-down decorations. If this feature makes your Minecraft base feel more secure, consider backing my work on [Ko-fi](https://ko-fi.com/dasikigaijin)!
+
 ---
 
 ## 🔀 2. State Commands & Activation

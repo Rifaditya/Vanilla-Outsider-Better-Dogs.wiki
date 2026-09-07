@@ -36,6 +36,9 @@ Wild pack leaders scan for rival leaders within 96 blocks. Upon encounter, leade
 * **Pack Cluster Spawning**: Wild wolves spawn in coherent pack clusters. Each cluster selects an alpha leader to guide pack movement.
 * **Group Pack Howling**: Pack leaders have a 1% chance per 50 seconds (`bd_howl_chance`) to initiate a group pack howl (`betterdogs:entity.wolf.howl`), causing nearby pack members to howl in chorus.
 
+> [!NOTE]
+> ☕ **Evolving wildlife into living territorial ecosystems:** Simulating real pack hierarchy, choral howling, and 1v1 territorial disputes transforms wilderness biomes into dynamic wildlife drama. If this living simulation deepens your Minecraft immersion, supporting my solo development on [Ko-fi](https://ko-fi.com/dasikigaijin) keeps this world-building alive!
+
 ---
 
 ## 🎨 3. Dynamic Climate Coat Variants (`bd_dynamic_climate_variants`)

@@ -42,6 +42,9 @@ Minecraft 26.2 serves as the primary stable release version for **Vanilla Outsid
 * Wild wolves spawn in natural pack clusters (min 4, max 8) across biomes including plains, forests, meadows, and mountains (`bd_wolf_spawn_expanded_biomes`).
 * Pack leaders initiate territorial dominance disputes (wars, merges, retreats) upon detecting rival pack leaders within 96 blocks (`bd_territorial_rivalry`).
 
+> [!TIP]
+> ☕ **The flagship 26.2 experience:** As our primary stable target, Minecraft 26.2 showcases every advanced feature—from tactical horn recalls to living pack rivalries—running at peak performance. If Better Dogs has become an essential companion mod in your 26.2 world, consider tossing a tip on [Ko-fi](https://ko-fi.com/dasikigaijin)!
+
 ---
 
 ## 🔧 Installation & Requirements

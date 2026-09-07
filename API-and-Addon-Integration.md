@@ -66,6 +66,9 @@ public class AddonHelper {
 }
 ```
 
+> [!NOTE]
+> ☕ **Empowering addon developers and datapack creators:** Exposing clean Duck interfaces like `WolfExtensions` and dynamic GameRule managers allows other mod authors to build companion expansions without fragile reflection. If you build addons or write datapacks for Better Dogs, supporting my solo development on [Ko-fi](https://ko-fi.com/dasikigaijin) helps ensure long-term API stability!
+
 ---
 
 ## 🔍 Jade WTHIT Tooltip Plugin (`BetterDogsJadePlugin`)

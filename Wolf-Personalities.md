@@ -39,6 +39,8 @@ Movement speed during active combat target engagement uses attribute modifiers a
 
 $$\text{Sprint Speed} = \text{Base Speed} \times \left(1 + \frac{\text{bd\_aggro\_speed\_percent}}{100}\right)$$
 
+> ☕ *Solo Dev Note: Balancing Aggressive, Normal, and Pacifist personalities so each temperament feels distinctly viable in survival took countless playtest hours. If you love having dogs with genuine personality, tossing a tip on [Ko-fi](https://ko-fi.com/dasikigaijin) keeps my solo research going!*
+
 ---
 
 ## 🧬 2. NBT Component Storage (`betterdogs:wolf_data`)

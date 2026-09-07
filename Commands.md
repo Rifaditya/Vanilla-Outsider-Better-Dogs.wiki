@@ -31,6 +31,9 @@ The `/betterdogs` command tree provides advanced debug tools for testing AI beha
 * **`/betterdogs debug action <targets> <actionType> [secondaryTarget]`**: Forces targeted wolves to immediately execute specific social actions (e.g. `howl`, `zoomies`, `beg`, `fetch`).
 * **`/betterdogs debug territory`**: Spawns a pre-configured wild pack territorial dispute scenario around the player to test pack war, merge, and retreat AI logic.
 
+> [!TIP]
+> ☕ **Instant testing & pack diagnostics:** Equipping the `/betterdogs debug` tree with direct AI actions and personality overrides saves mapmakers and server admins hours of scenario testing. If you appreciate having powerful developer tools at your fingertips, stopping by my [Ko-fi](https://ko-fi.com/dasikigaijin) helps support continued refinement!
+
 ---
 
 *Back to [[Home]] | View [[GameRules]]*

@@ -28,6 +28,9 @@ The Minecraft 26.1.2 release of **Vanilla Outsider: Better Dogs** provides compl
 * **GameRules Authority**: All namespaced GameRules (`betterdogs:*`) supported under `DynamicGameRuleManager`.
 * **Goat Horn & Boarding Systems**: Goat horn tactical commands and vehicle riding mechanics fully operational.
 
+> [!TIP]
+> ☕ **Embracing modern annual drops & Java 25:** Minecraft 26.1.2 ushered in modern Mojang mappings and Java 25 runtimes. If you appreciate having companion mods that run flawlessly on early 26.x drops, supporting my independent work on [Ko-fi](https://ko-fi.com/dasikigaijin) keeps this project thriving!
+
 ---
 
 ## 🔧 Installation & Requirements

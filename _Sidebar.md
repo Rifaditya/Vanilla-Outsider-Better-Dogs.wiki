@@ -18,6 +18,18 @@
 
 ---
 
+* [[🏛️ MC 1.20.1 Portal|1.20.1-Home]]
+* [[🌿 MC 1.21.1 Portal|1.21.1-Home]]
+* [[❄️ MC 1.21.11 Portal|1.21.11-Home]]
+* [[👑 MC 26.1.2 Portal|26.1.2-Home]]
+* [[🎯 MC 26.2 Portal|26.2-Home]]
+* [[⚡ MC 26.3 Portal|26.3-Home]]
+<br>
+
+☕ [Support Solo Dev on Ko-fi](https://ko-fi.com/dasikigaijin)
+
+---
+
 <details>
 <summary><b>🇨🇳 简体中文 (Simplified Chinese)</b></summary>
 
@@ -36,6 +48,15 @@
 * [[📊 HUD 与诊断|zh_cn-HUD-and-Diagnostics]]
 * [[🏆 进度指南|zh_cn-Advancements]]
 * [[🎨 GUI 配置界面|zh_cn-Configuration]]
+
+---
+
+* [[🏛️ MC 1.20.1 门户|1.20.1-Home]]
+* [[🌿 MC 1.21.1 门户|1.21.1-Home]]
+* [[❄️ MC 1.21.11 门户|1.21.11-Home]]
+* [[👑 MC 26.1.2 门户|26.1.2-Home]]
+* [[🎯 MC 26.2 门户|26.2-Home]]
+* [[⚡ MC 26.3 门户|26.3-Home]]
 
 </details>
 
@@ -58,6 +79,15 @@
 * [[🏆 進度指南|zh_tw-Advancements]]
 * [[🎨 GUI 設定介面|zh_tw-Configuration]]
 
+---
+
+* [[🏛️ MC 1.20.1 門戶|1.20.1-Home]]
+* [[🌿 MC 1.21.1 門戶|1.21.1-Home]]
+* [[❄️ MC 1.21.11 門戶|1.21.11-Home]]
+* [[👑 MC 26.1.2 門戶|26.1.2-Home]]
+* [[🎯 MC 26.2 門戶|26.2-Home]]
+* [[⚡ MC 26.3 門戶|26.3-Home]]
+
 </details>
 
 <details>
@@ -78,6 +108,15 @@
 * [[📊 HUD и диагностика|ru_ru-HUD-and-Diagnostics]]
 * [[🏆 Достижения|ru_ru-Advancements]]
 * [[🎨 Меню конфигурации|ru_ru-Configuration]]
+
+---
+
+* [[🏛️ MC 1.20.1 Портал|1.20.1-Home]]
+* [[🌿 MC 1.21.1 Портал|1.21.1-Home]]
+* [[❄️ MC 1.21.11 Портал|1.21.11-Home]]
+* [[👑 MC 26.1.2 Портал|26.1.2-Home]]
+* [[🎯 MC 26.2 Портал|26.2-Home]]
+* [[⚡ MC 26.3 Портал|26.3-Home]]
 
 </details>
 
@@ -100,6 +139,15 @@
 * [[🏆 Progresos|es_es-Advancements]]
 * [[🎨 Pantalla de Configuración|es_es-Configuration]]
 
+---
+
+* [[🏛️ MC 1.20.1 Portal|1.20.1-Home]]
+* [[🌿 MC 1.21.1 Portal|1.21.1-Home]]
+* [[❄️ MC 1.21.11 Portal|1.21.11-Home]]
+* [[👑 MC 26.1.2 Portal|26.1.2-Home]]
+* [[🎯 MC 26.2 Portal|26.2-Home]]
+* [[⚡ MC 26.3 Portal|26.3-Home]]
+
 </details>
 
 <details>
@@ -120,6 +168,15 @@
 * [[📊 HUD & Diagnose|de_de-HUD-and-Diagnostics]]
 * [[🏆 Fortschritte|de_de-Advancements]]
 * [[🎨 Konfigurations-GUI|de_de-Configuration]]
+
+---
+
+* [[🏛️ MC 1.20.1 Portal|1.20.1-Home]]
+* [[🌿 MC 1.21.1 Portal|1.21.1-Home]]
+* [[❄️ MC 1.21.11 Portal|1.21.11-Home]]
+* [[👑 MC 26.1.2 Portal|26.1.2-Home]]
+* [[🎯 MC 26.2 Portal|26.2-Home]]
+* [[⚡ MC 26.3 Portal|26.3-Home]]
 
 </details>
 
@@ -142,6 +199,15 @@
 * [[🏆 Progrès|fr_fr-Advancements]]
 * [[🎨 Configuration GUI|fr_fr-Configuration]]
 
+---
+
+* [[🏛️ MC 1.20.1 Portail|1.20.1-Home]]
+* [[🌿 MC 1.21.1 Portail|1.21.1-Home]]
+* [[❄️ MC 1.21.11 Portail|1.21.11-Home]]
+* [[👑 MC 26.1.2 Portail|26.1.2-Home]]
+* [[🎯 MC 26.2 Portail|26.2-Home]]
+* [[⚡ MC 26.3 Portail|26.3-Home]]
+
 </details>
 
 <details>
@@ -162,6 +228,15 @@
 * [[📊 HUD e Diagnóstico|pt_br-HUD-and-Diagnostics]]
 * [[🏆 Progressos|pt_br-Advancements]]
 * [[🎨 Configuração GUI|pt_br-Configuration]]
+
+---
+
+* [[🏛️ MC 1.20.1 Portal|1.20.1-Home]]
+* [[🌿 MC 1.21.1 Portal|1.21.1-Home]]
+* [[❄️ MC 1.21.11 Portal|1.21.11-Home]]
+* [[👑 MC 26.1.2 Portal|26.1.2-Home]]
+* [[🎯 MC 26.2 Portal|26.2-Home]]
+* [[⚡ MC 26.3 Portal|26.3-Home]]
 
 </details>
 
@@ -184,6 +259,15 @@
 * [[🏆 進捗・実績ガイド|ja_jp-Advancements]]
 * [[🎨 GUI設定ガイド|ja_jp-Configuration]]
 
+---
+
+* [[🏛️ MC 1.20.1 ポータル|1.20.1-Home]]
+* [[🌿 MC 1.21.1 ポータル|1.21.1-Home]]
+* [[❄️ MC 1.21.11 ポータル|1.21.11-Home]]
+* [[👑 MC 26.1.2 ポータル|26.1.2-Home]]
+* [[🎯 MC 26.2 ポータル|26.2-Home]]
+* [[⚡ MC 26.3 ポータル|26.3-Home]]
+
 </details>
 
 <details>
@@ -204,6 +288,15 @@
 * [[📊 Tampilan HUD & Status|id_id-HUD-and-Diagnostics]]
 * [[🏆 Kemajuan (Advancements)|id_id-Advancements]]
 * [[🎨 Layar Konfigurasi GUI|id_id-Configuration]]
+
+---
+
+* [[🏛️ MC 1.20.1 Portal|1.20.1-Home]]
+* [[🌿 MC 1.21.1 Portal|1.21.1-Home]]
+* [[❄️ MC 1.21.11 Portal|1.21.11-Home]]
+* [[👑 MC 26.1.2 Portal|26.1.2-Home]]
+* [[🎯 MC 26.2 Portal|26.2-Home]]
+* [[⚡ MC 26.3 Portal|26.3-Home]]
 
 </details>
 
@@ -226,79 +319,16 @@
 * [[🏆 발전 과제 가이드|ko_kr-Advancements]]
 * [[🎨 GUI 설정 가이드|ko_kr-Configuration]]
 
+---
+
+* [[🏛️ MC 1.20.1 포털|1.20.1-Home]]
+* [[🌿 MC 1.21.1 포털|1.21.1-Home]]
+* [[❄️ MC 1.21.11 포털|1.21.11-Home]]
+* [[👑 MC 26.1.2 포털|26.1.2-Home]]
+* [[🎯 MC 26.2 포털|26.2-Home]]
+* [[⚡ MC 26.3 포털|26.3-Home]]
+
 </details>
-
----
-
-#### 🏛️ MC 1.20.1 Wiki
-* [[1.20.1 Portal|1.20.1-Home]]
-* [[Personalities|1.20.1-Wolf-Personalities]]
-* [[Guard Mode|1.20.1-Guard-Mode-and-Sentinels]]
-* [[Genetics & Breeding|1.20.1-Breeding-and-Genetics]]
-* [[GameRules|1.20.1-GameRules]]
-* [[Commands|1.20.1-Commands]]
-* [[Setup & Build|1.20.1-Developer-Setup-and-Building]]
-* [[Architecture & Mixins|1.20.1-Architecture-and-Mixins]]
-
----
-
-#### 🌿 MC 1.21.1 Wiki
-* [[1.21.1 Portal|1.21.1-Home]]
-* [[Personalities|1.21.1-Wolf-Personalities]]
-* [[Guard Mode|1.21.1-Guard-Mode-and-Sentinels]]
-* [[Genetics & Breeding|1.21.1-Breeding-and-Genetics]]
-* [[GameRules|1.21.1-GameRules]]
-* [[Commands|1.21.1-Commands]]
-* [[Setup & Build|1.21.1-Developer-Setup-and-Building]]
-* [[Architecture & Mixins|1.21.1-Architecture-and-Mixins]]
-
----
-
-#### ❄️ MC 1.21.11 Wiki
-* [[1.21.11 Portal|1.21.11-Home]]
-* [[Personalities|1.21.11-Wolf-Personalities]]
-* [[Guard Mode|1.21.11-Guard-Mode-and-Sentinels]]
-* [[Genetics & Breeding|1.21.11-Breeding-and-Genetics]]
-* [[GameRules|1.21.11-GameRules]]
-* [[Commands|1.21.11-Commands]]
-* [[Setup & Build|1.21.11-Developer-Setup-and-Building]]
-* [[Architecture & Mixins|1.21.11-Architecture-and-Mixins]]
-
----
-
-#### 👑 MC 26.1.2 Wiki
-* [[26.1.2 Portal|26.1.2-Home]]
-* [[Personalities|26.1.2-Wolf-Personalities]]
-* [[Guard Mode|26.1.2-Guard-Mode-and-Sentinels]]
-* [[Genetics & Breeding|26.1.2-Breeding-and-Genetics]]
-* [[GameRules|26.1.2-GameRules]]
-* [[Commands|26.1.2-Commands]]
-* [[Setup & Build|26.1.2-Developer-Setup-and-Building]]
-* [[Architecture & Mixins|26.1.2-Architecture-and-Mixins]]
-
----
-
-#### 🎯 MC 26.2 Wiki
-* [[26.2 Portal|26.2-Home]]
-* [[Personalities|26.2-Wolf-Personalities]]
-* [[Guard Mode|26.2-Guard-Mode-and-Sentinels]]
-* [[Genetics & Breeding|26.2-Breeding-and-Genetics]]
-* [[GameRules|26.2-GameRules]]
-* [[Commands|26.2-Commands]]
-* [[Setup & Build|26.2-Developer-Setup-and-Building]]
-* [[Architecture & Mixins|26.2-Architecture-and-Mixins]]
-
----
-
-#### ⚡ MC 26.3 Wiki
-* [[26.3 Portal|26.3-Home]]
-* [[Personalities|26.3-Wolf-Personalities]]
-* [[Guard Mode|26.3-Guard-Mode-and-Sentinels]]
-* [[Genetics & Breeding|26.3-Breeding-and-Genetics]]
-* [[GameRules|26.3-GameRules]]
-* [[Commands|26.3-Commands]]
-* [[Setup & Build|26.3-Developer-Setup-and-Building]]
-* [[Architecture & Mixins|26.3-Architecture-and-Mixins]]
 
 ---
 

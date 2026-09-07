@@ -32,6 +32,8 @@ $$\text{Offspring Personality} = \begin{cases}
 \text{Diluted Reversion} & \text{Prob} = 50\% \quad (\text{Aggressive + Pacifist})
 \end{cases}$$
 
+> ☕ *Solo Dev Note: Modeling realistic Punnett square inheritance and variable puppy litters ($1 \to 4$) brings animal husbandry to life with true genetic depth. If breeding canine lineages is one of your favorite pastimes, tossing a tip on [Ko-fi](https://ko-fi.com/dasikigaijin) directly supports future updates!*
+
 ---
 
 ## 🐕 2. Variable Litter Sizes

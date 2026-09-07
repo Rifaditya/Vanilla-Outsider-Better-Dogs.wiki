@@ -42,6 +42,8 @@ Execute the Gradle build command using the `--no-daemon` flag:
 .\gradlew.bat build --no-daemon
 ```
 
+> ☕ *Solo Dev Note: Maintaining lockstep compilation across 6 Minecraft versions (from 1.20.1 legacy all the way to modern 26.x drops) requires obsessive toolchain hygiene and clean Gradle configurations. If you learn from or build on these open-source architectures, supporting my work on [Ko-fi](https://ko-fi.com/dasikigaijin) directly backs that dedication!*
+
 ### Output Build Artifacts
 Upon clean compilation and test execution:
 1. The built release JAR will be generated in `build/libs/`:

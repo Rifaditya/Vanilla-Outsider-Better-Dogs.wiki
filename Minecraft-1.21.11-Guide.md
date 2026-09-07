@@ -30,6 +30,9 @@ The Minecraft 1.21.11 release of **Vanilla Outsider: Better Dogs** provides comp
 * **Autonomous Ground Feeding**: Dogs seek out and consume dropped edible meat to heal, incrementing `feedCount` and triggering favorite treat zoomies.
 * **Command Suite & Advancements**: Full Brigadier `/betterdogs` command suite and 13 custom Husbandry advancements.
 
+> [!TIP]
+> ☕ **Navigating Winter Drop package relocations:** Adapting to 1.21.11's relocated `animal.wolf.Wolf` classes while maintaining identical gameplay across all versions requires continuous precision. If you enjoy seamless Winter Drop mod compatibility, supporting my work on [Ko-fi](https://ko-fi.com/dasikigaijin) keeps my mod ports flowing!
+
 ---
 
 ## 🔧 Installation & Requirements

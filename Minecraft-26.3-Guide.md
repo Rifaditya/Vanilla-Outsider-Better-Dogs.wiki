@@ -27,6 +27,9 @@ The Minecraft 26.3 release of **Vanilla Outsider: Better Dogs** tracks upcoming 
 * **DasikLibrary 1.8.8 Alignment**: Updated integration with `DynamicGameRuleManager` 1.8.8+, providing dynamic hot-reloading for namespaced rules without server restarts.
 * **Advanced Flanking & AI Raycasting**: Enhanced spatial path evaluation (`bd_flanking_raycast_check`) to prevent pathfinding deadlocks around steep cliffs and tight caves.
 
+> [!TIP]
+> ☕ **Pioneering snapshot development:** Tracking Mojang snapshot cycles and upgrading component serialization codecs on day zero takes relentless dedication. If you love staying on the bleeding edge of Minecraft snapshots with working companion AI, buying me a coffee on [Ko-fi](https://ko-fi.com/dasikigaijin) keeps my research running!
+
 ---
 
 ## 🔧 Installation & Setup

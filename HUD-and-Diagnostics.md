@@ -26,6 +26,8 @@
 | **Favorite Treat** | `betterdogs.jade.treat` | Displays the discovered favorite treat item for the targeted wolf. |
 | **Dynamic Health Bar** | `config.jade.plugin_vanilla-outsider-better-dogs.wolf_health` | Renders accurate max health bars accounting for personality HP bonuses. |
 
+> ☕ *Solo Dev Note: Integrating zero-allocation Jade and Wthit tooltips allows players to inspect companion genetics and guard coordinates at a glance without cluttering the screen. If you love clean diagnostic ergonomics, tipping on [Ko-fi](https://ko-fi.com/dasikigaijin) helps support my ongoing UI maintenance!*
+
 ---
 
 ## ✨ Visual Particles & Alarm Densities

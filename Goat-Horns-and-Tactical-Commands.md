@@ -26,6 +26,8 @@ Sounding a goat horn issues tactical orders to all owned wolves within a 64-bloc
 | **Sing Horn** | **Tactical Override** | Commands Aggressive wolves to adopt Pacifist defensive rules for 30 seconds (`bd_horn_override_duration`), preventing reckless attacks during hazardous encounters. |
 | **Seek / Call Horn** | **Recall Pack** | Recalls distant following wolves back to the player's position, canceling active chase AI goals. |
 
+> 📯 *Solo Dev Tip: Giving purpose to vanilla goat horns by turning them into tactical acoustic commands lets you lead your pack like a genuine ranger. If commanding your wolf pack across biomes makes survival adventures feel epic, feel free to stop by my [Ko-fi](https://ko-fi.com/dasikigaijin) to support future updates!*
+
 ---
 
 ## ⏱️ 2. Pathing & Override Timeouts

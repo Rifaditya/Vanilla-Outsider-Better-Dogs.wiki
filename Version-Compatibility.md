@@ -1,4 +1,4 @@
-﻿# Version Compatibility & Lifecycle Policy
+# Version Compatibility & Lifecycle Policy
 
 *[[Home]] / Version Compatibility*
 
@@ -16,6 +16,8 @@
 | **MC 26.1.2** | `4.24.1+26.1.2` | Java 25 | Loom 1.15+ / Gradle 9.3+ | 🟢 Active Release | [[MC 26.1.2 Guide\|Minecraft-26.1.2-Guide]] |
 | **MC 26.2** | `4.24.8+26.2` | Java 25 | Loom 1.15+ / Gradle 9.3+ | 🟢 Primary Target | [[MC 26.2 Guide\|Minecraft-26.2-Guide]] |
 | **MC 26.3** | `4.24.8+26.3` | Java 25 | Loom 1.15+ / Gradle 9.3+ | 🟢 Snapshot Build | [[MC 26.3 Guide\|Minecraft-26.3-Guide]] |
+
+> ☕ *Solo Dev Note: Supporting 6 distinct Minecraft version anchors in lockstep parity—from legacy 1.20.1 to bleeding-edge 26.x drops—requires compiling, testing, and verifying dozens of matrix permutations on every release. If you appreciate having mods that never leave your favorite game version behind, tipping on [Ko-fi](https://ko-fi.com/dasikigaijin) directly fuels that commitment!*
 
 ---
 

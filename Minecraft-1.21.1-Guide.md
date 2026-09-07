@@ -30,6 +30,9 @@ The Minecraft 1.21.1 release of **Vanilla Outsider: Better Dogs** provides compl
 * **Autonomous Ground Feeding**: Dogs seek out and consume dropped edible meat to heal, incrementing `feedCount` and triggering favorite treat zoomies.
 * **Command Suite & Advancements**: Full Brigadier `/betterdogs` command suite and 13 custom Husbandry advancements.
 
+> [!TIP]
+> ☕ **Harnessing native 1.21.1 attribute scaling:** Combining Minecraft 1.21.1's native `Attributes.SCALE` and 9 wolf coat variants with dynamic personality traits creates a deeply immersive companion overhaul. If you love playing on 1.21.1, consider tossing a tip on [Ko-fi](https://ko-fi.com/dasikigaijin)!
+
 ---
 
 ## 🔧 Installation & Requirements

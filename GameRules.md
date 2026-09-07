@@ -65,6 +65,9 @@ All server options in **Vanilla Outsider: Better Dogs** are controlled dynamical
 | `betterdogs:bd_nemesis_duration_days` | Integer | `3` | Number of in-game days a pack holds a grudge against a mob type (3 days). |
 | `betterdogs:bd_debugging` | Boolean | `false` | Enables detailed AI system logs and unlocks `/betterdogs debug` subcommands. |
 
+> [!NOTE]
+> ☕ **True sandbox freedom with over 30 namespaced GameRules:** Allowing players and server admins to fine-tune everything from pack flanking tactics to breeding inheritance odds without artificial caps is a core design invariant. If you enjoy having complete server sovereignty, consider tipping on [Ko-fi](https://ko-fi.com/dasikigaijin) to support my ongoing development!
+
 ---
 
 *Back to [[Home]] | View [[Commands]]*

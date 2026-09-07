@@ -12,6 +12,8 @@ Welcome to the official documentation portal for **Vanilla Outsider: Better Dogs
 
 Select your target Minecraft version below to enter its **dedicated, isolated Wiki** with tailored mechanics, GameRules, command trees, installation guides, and developer references:
 
+> ☕ **Passionate about canine companions in Minecraft?** I spend hundreds of hours engineering dynamic pack tactics, authentic genetics, and deep companion AI so dogs feel like genuine lifelong companions. If you'd like to back my independent solo development, you can grab a coffee or check out early builds on [Ko-fi](https://ko-fi.com/dasikigaijin)!
+
 ---
 
 ## 📦 Select Your Minecraft Version Wiki
