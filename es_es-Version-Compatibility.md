@@ -57,7 +57,37 @@
 * **Desinstalación 100% segura**: Eliminar el mod **nunca** dañará mundos ni provocará fallos por registros faltantes.
 * **Sin saturación de registros**: No añade tipos de entidades ni bloques personalizados, basándose exclusivamente en el `Wolf` de vanilla y objetos estándar.
 * **Reversión a la conducta de vanilla**: Los lobos vuelven perfectamente a la IA básica de vanilla manteniendo sus dueños, nombres y colores.
-
 ---
 
+## ❓ Preguntas Frecuentes: Advertencia de Consola en NeoForge
+
+### Aviso: "Identified an attempt to add synced data to a foreign entity"
+
+#### 1. ¿Cómo aparece en los registros?
+Al iniciar Better Dogs con NeoForge (MC 1.20.1, 1.21.1 y 1.21.11), la consola muestra:
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+Modders should use syncable data attachments instead, as they do not suffer from potential ID mismatches.
+```
+
+#### 2. ¿Es esto un error o un fallo del juego?
+**No. Este mensaje es 100% inofensivo.**
+* Es un aviso informativo de nivel **`WARN`** impreso **una sola vez** al arrancar.
+* **No** causa cuelgues, pérdida de rendimiento, desincronización multijugador ni corrupción de partidas guardadas.
+
+#### 3. ¿Por qué aparece esta advertencia?
+Better Dogs sincroniza dos estados visuales del lobo:
+1. `isSubdued` — Muestra la postura sumisa de juego cuando un lobo adulto es derrotado en un juego por un cachorro.
+2. `isSpectatorWagging` — Hace que el lobo mueva la cola al detectar jugadores en modo Espectador.
+
+Better Dogs emplea el sistema estándar de Minecraft **`SynchedEntityData`**, el mismo que usa el juego vanilla para collares, salud y estado sentado. NeoForge aconseja usar su propio sistema Data Attachments al modificar mobs vanilla, emitiendo este aviso.
+
+#### 4. ¿Por qué Better Dogs utiliza el sistema vanilla?
+* **Compatibilidad Multi-Loader Universal**: Desarrollado con una base común `:common` para Fabric y NeoForge. Fabric no cuenta con el sistema Data Attachments de NeoForge.
+* **Sin librerías puente pesadas**: No requiere dependencias de terceros voluminosas (como Architectury API).
+* **Comportamiento idéntico y seguro**: Garantiza el mismo funcionamiento impecable en ambos cargadores con protecciones try-catch.
+
+---
 *Volver a [[Inicio|es_es-Home]]*

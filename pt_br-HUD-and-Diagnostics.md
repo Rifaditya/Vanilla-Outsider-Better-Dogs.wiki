@@ -47,7 +47,11 @@ Com depuração ativa (`/gamerule betterdogs:bd_debugging true`), administradore
 ### Atalhos da vara de depuração (Debug Stick)
 * **Ciclo de personalidade**: Clique direito com o Debug Stick alterna a personalidade (`NORMAL` -> `AGGRESSIVE` -> `PACIFIST`).
 * **Ciclo de tamanho**: Shift + Clique direito com o Debug Stick alterna a escala de renderização física.
-
 ---
 
+## 📋 Diagnósticos de Console e Aviso do NeoForge
+
+* Veja a explicação completa sobre o aviso seguro do console NeoForge em [[Compatibilidade de Versões|pt_br-Version-Compatibility]].
+
+---
 *Voltar para [[Início|pt_br-Home]]*

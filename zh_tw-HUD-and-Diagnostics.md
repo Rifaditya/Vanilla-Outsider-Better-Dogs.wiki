@@ -47,7 +47,11 @@
 ### 原版除錯棒 (Debug Stick) 快捷操作
 * **個性循環切換**：手持原版除錯棒點擊右鍵狼實體，可按順序循環切換個性 (`NORMAL` -> `AGGRESSIVE` -> `PACIFIST`)。
 * **體型縮放調節**：蹲下 (Shift) + 手持除錯棒點擊右鍵狼實體，可循環切換其實體渲染體型縮放比例。
-
 ---
 
+## 📋 控制台診斷與 NeoForge 警告說明
+
+* 有關 NeoForge 安全控制台啟動警告的詳細說明，請參閱 [[版本相容性矩陣|zh_tw-Version-Compatibility]]。
+
+---
 *返回 [[首頁|zh_tw-Home]]*

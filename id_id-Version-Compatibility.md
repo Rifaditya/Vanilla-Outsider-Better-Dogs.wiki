@@ -28,7 +28,37 @@ Better Dogs dirawat secara paralel di berbagai era versi Minecraft untuk menjami
    * Jika mod dicopot, semua serigala kembali ke tingkah laku serigala vanilla tanpa merusak data dunia atau menyebabkan *crash*.
 3. **Kompatibilitas Multipemain**:
    * Mod ini berfungsi penuh di sisi server. Pemain dengan klien Minecraft vanilla murni dapat bergabung ke server tanpa perlu memasang mod.
-
 ---
 
+## ❓ Tanya Jawab: Peringatan Log Konsol NeoForge
+
+### Peringatan: "Identified an attempt to add synced data to a foreign entity"
+
+#### 1. Pesan apa yang muncul di konsol?
+Saat meluncurkan Better Dogs pada NeoForge (MC 1.20.1, 1.21.1, dan 1.21.11), log konsol mencatat:
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+Modders should use syncable data attachments instead, as they do not suffer from potential ID mismatches.
+```
+
+#### 2. Apakah ini kesalahan atau crash?
+**Tidak. Pesan ini 100% tidak berbahaya.**
+* Ini adalah pemberitahuan penasihat tingkat **`WARN`** yang dicetak **hanya satu kali** saat peluncuran game.
+* Pesan ini **tidak** menyebabkan crash, lag, desync multipemain, maupun kerusakan berkas simpanan dunia.
+
+#### 3. Mengapa pesan ini muncul?
+Better Dogs menyelaraskan 2 status visual anjing:
+1. `isSubdued` — Menampilkan postur tunduk saat anjing dewasa kalah bermain dengan anak anjing.
+2. `isSpectatorWagging` — Membuat anjing menggoyangkan ekor saat mendeteksi pemain dalam Mode Spectator.
+
+Better Dogs menggunakan sistem bawaan resmi Minecraft **`SynchedEntityData`**—sistem inti yang sama yang digunakan Minecraft vanilla untuk menyinkronkan warna kalung, postur duduk, dan kesehatan serigala. NeoForge menyarankan penggunaan sistem *Data Attachments* miliknya sendiri saat memodifikasi entitas vanilla, sehingga memunculkan pesan penasihat ini.
+
+#### 4. Mengapa Better Dogs menggunakan SynchedEntityData vanilla?
+* **Kompatibilitas Multi-Loader Universal**: Better Dogs dibangun dari modul `:common` bersama untuk Fabric dan NeoForge. Fabric tidak memiliki sistem Data Attachments NeoForge.
+* **Bebas Bloatware Pihak Ketiga**: Penggunaan sistem vanilla membuat Better Dogs tidak memerlukan pustaka jembatan pihak ketiga yang berat (seperti Architectury API).
+* **Perilaku 100% Identik**: Logika yang sama dieksekusi secara mulus dan konsisten di kedua mod loader dengan pengaman *try-catch fail-safe*.
+
+---
 *Kembali ke [[Beranda|id_id-Home]]*

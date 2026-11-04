@@ -47,7 +47,11 @@ Avec le débogage activé (`/gamerule betterdogs:bd_debugging true`), les admini
 ### Raccourcis du bâton de débogage (Debug Stick)
 * **Changement de personnalité** : Clic droit avec le Debug Stick pour alterner (`NORMAL` -> `AGGRESSIVE` -> `PACIFIST`).
 * **Changement de taille** : Shift + Clic droit avec le Debug Stick pour alterner l'échelle de taille.
-
 ---
 
+## 📋 Diagnostics de Console & Notification NeoForge
+
+* Consultez [[Compatibilité des Versions|fr_fr-Version-Compatibility]] pour l'explication complète sur l'avertissement sécurisé de NeoForge.
+
+---
 *Retour à [[Accueil|fr_fr-Home]]*

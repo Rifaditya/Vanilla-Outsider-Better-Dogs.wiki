@@ -47,7 +47,11 @@ Con la depuración activa (`/gamerule betterdogs:bd_debugging true`), los admini
 ### Atajos con el palo de depuración (Debug Stick)
 * **Alternar personalidad**: Clic derecho con el palo de depuración alterna la personalidad (`NORMAL` -> `AGGRESSIVE` -> `PACIFIST`).
 * **Alternar escala**: Shift + Clic derecho con el palo de depuración alterna la escala de renderizado físico.
-
 ---
 
+## 📋 Diagnósticos de Consola y Aviso de NeoForge
+
+* Consulte [[Compatibilidad de Versiones|es_es-Version-Compatibility]] para ver la explicación completa sobre el aviso seguro de NeoForge.
+
+---
 *Volver a [[Inicio|es_es-Home]]*

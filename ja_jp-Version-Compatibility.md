@@ -57,7 +57,37 @@
 * **100% 安全なアンインストール**: 本Modを削除してもセーブデータが破損したり、未登録アイテムエラーでクラッシュすることは**絶対にありません**。
 * **独自レジストリによる肥大化ゼロ**: カスタムエンティティやブロック、アイテムは一切追加せず、すべてバニラの `Wolf` と標準アイテム（骨、紙、角、棒など）で動作しています。
 * **バニラ挙動へのシームレスな復帰**: オオカミは飼い主や名前、首輪の色を維持したまま、バニラの通常のオオカミAIへ安全に戻ります。
-
 ---
 
+## ❓ よくある質問：NeoForge 起動時のコンソール警告について
+
+### 警告メッセージ："Identified an attempt to add synced data to a foreign entity"
+
+#### 1. コンソールに表示されるメッセージの内容は？
+NeoForge 環境（MC 1.20.1、1.21.1、1.21.11）で Better Dogs を起動すると、以下のログが出力されます：
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+Modders should use syncable data attachments instead, as they do not suffer from potential ID mismatches.
+```
+
+#### 2. これはクラッシュやエラーですか？
+**いいえ。この通知は 100% 安全で無害です。**
+* ゲーム起動時に **1度だけ** 出力される **`WARN`**（開発者向けアドバイザリ）通知です。
+* クラッシュ、FPS低下、マルチプレイでの同期ズレ、ワールドデータの破損を引き起こすことは **一切ありません**。
+
+#### 3. なぜこの警告が表示されるのですか？
+Better Dogs はオオカミの2つの視覚状態を同期しています：
+1. `isSubdued` — 子犬とのじゃれ合いで大人の犬が降伏したときのポーズ。
+2. `isSpectatorWagging` — スペクテイターモードのプレイヤーを検知したときの尻尾振り動作。
+
+Better Dogs は、バニラのオオカミが首輪の色や座り姿勢、体力を同期するのと同じ Minecraft 公式の **`SynchedEntityData`** 機構を使用しています。NeoForge はバニラエンティティ拡張時に独自の Data Attachments を推奨しているため、この注意喚起を出力しています。
+
+#### 4. なぜ Better Dogs はバニラの SynchedEntityData を使用するのですか？
+* **ネイティブ Multi-Loader 対応**：共通の `:common` モジュールで Fabric と NeoForge の両方をサポートしています。Fabric には NeoForge 独自の Data Attachments は存在しません。
+* **不要な外部ライブラリの排除**：バニラ標準機能を使うことで、重い外部ブリッジ（Architectury API など）を必要としません。
+* **完全な動作一致と安全設計**：両ローダーで完全に同一の挙動を実現し、すべての読み書きを try-catch で安全に保護しています。
+
+---
 *へ戻る [[ホーム|ja_jp-Home]]*

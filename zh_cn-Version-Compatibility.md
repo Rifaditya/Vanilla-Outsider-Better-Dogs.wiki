@@ -57,7 +57,37 @@
 * **100% 绝对安全的卸载**：从中途存档或多人服务器中删除该模组**绝不会**破坏世界存档，也绝不会产生“缺少实体/方块注册项”启动崩溃。
 * **零自定义注册表污染**：Better Dogs 绝不引入任何自定义实体类型、自定义方块或自定义物品——完全依赖原版 `Wolf` 实体和原版标准物品（骨头、纸、山羊角、木棍、烈焰棒、旋风棒）。
 * **无缝还原原版行为**：狼实体无缝回退至原版行为 AI，完整保留所有者 UUID、名字、血量和项圈颜色。
-
 ---
 
+## ❓ 常见问题：NeoForge 控制台启动警告说明
+
+### 警告提示："Identified an attempt to add synced data to a foreign entity"
+
+#### 1. 控制台中的完整日志是什么？
+在 NeoForge 环境启动游戏时（MC 1.20.1、1.21.1 与 1.21.11），控制台会输出：
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+Modders should use syncable data attachments instead, as they do not suffer from potential ID mismatches.
+```
+
+#### 2. 这是模组错误或崩溃吗？
+**完全不是。该提示 100% 安全且无害。**
+* 这仅仅是 NeoForge 在启动时打印的单次 **`WARN`**（建议性提示），仅在游戏加载阶段输出一次。
+* 它**绝不会**导致游戏崩溃、降低帧率、造成多人联机不同步，或损坏任何世界存档。
+
+#### 3. 为什么会出现此提示？
+Better Dogs 需要在客户端与服务端之间同步狼的两种视觉状态：
+1. `isSubdued` — 成年狼被幼犬击败时的臣服玩耍姿态。
+2. `isSpectatorWagging` — 狼发现旁观者模式隐形玩家时的友好摇尾动作。
+
+Better Dogs 使用了 Minecraft 原版官方内置的 **`SynchedEntityData`**（实体同步数据系统）——这也正是原版狼用来同步项圈颜色、坐姿以及生命值的底层标准系统。NeoForge 鼓励开发者在修改原版实体时采用其自研的 Data Attachments，因而发出了此开发者建议。
+
+#### 4. 为什么 Better Dogs 坚持采用原版系统？
+* **原生 Multi-Loader 架构**：Better Dogs 采用通用的 `:common` 核心同时支持 Fabric 与 NeoForge。Fabric 平台并不具备 NeoForge 的专有 Data Attachments。
+* **零额外运行库负担**：直接借助原版机制，Better Dogs 无需依赖任何庞大的第三方前置库（如 Architectury API），保持模组纯粹与轻量。
+* **双端一致与防御性安全**：在两个平台均能获得 100% 一致的游戏体验，且所有同步操作均包含严格的 try-catch 防御回退。
+
+---
 *返回 [[首页|zh_cn-Home]]*

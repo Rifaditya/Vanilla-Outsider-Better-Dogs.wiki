@@ -47,7 +47,11 @@ Bei aktiviertem Debugging (`/gamerule betterdogs:bd_debugging true`) erhalten Ad
 ### Debug-Stock-Kürzel
 * **Persönlichkeitswechsel**: Rechtsklick mit einem Debug-Stock wechselt die Persönlichkeit (`NORMAL` -> `AGGRESSIVE` -> `PACIFIST`).
 * **Größenanpassung**: Shift + Rechtsklick mit einem Debug-Stock wechselt die Skalierung des Wolfs.
-
 ---
 
+## 📋 Konsolendiagnose & NeoForge-Hinweise
+
+* Eine ausführliche Erklärung zum harmlosen NeoForge-Startlog-Hinweis finden Sie unter [[Versionskompatibilität|de_de-Version-Compatibility]].
+
+---
 *Zurück zu [[Startseite|de_de-Home]]*

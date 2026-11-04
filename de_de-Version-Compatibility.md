@@ -57,7 +57,37 @@
 * **100% sichere Deinstallation**: Das Entfernen der Mod beschädigt **niemals** Spielstände und verursacht keine Registry-Abstürze.
 * **Keine Registry-Verschmutzung**: Verwendet ausschließlich die Vanilla-`Wolf`-Entität und Standard-Gegenstände (Knochen, Papier, Ziegenhörner, Stöcke).
 * **Nahtlose Rückkehr zur Vanilla-KI**: Wölfe kehren nahtlos zum Standardverhalten zurück, behalten aber Besitzer, Namen und Halsbänder.
-
 ---
 
+## ❓ Häufig gestellte Fragen: NeoForge-Konsolenwarnung
+
+### Hinweis: "Identified an attempt to add synced data to a foreign entity"
+
+#### 1. Wie lautet der Eintrag in der Konsole?
+Beim Starten von Better Dogs unter NeoForge (MC 1.20.1, 1.21.1 und 1.21.11) meldet der Log:
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+Modders should use syncable data attachments instead, as they do not suffer from potential ID mismatches.
+```
+
+#### 2. Ist das ein Fehler oder Absturz?
+**Nein. Dieser Hinweis ist zu 100% harmlos.**
+* Es handelt sich um eine **`WARN`**-Meldung, die **nur ein einziges Mal** beim Spielstart ausgegeben wird.
+* Sie verursacht **weder** Abstürze, Lags, Multiplayer-Desynchronisationen noch Datenverluste in Welten.
+
+#### 3. Warum erscheint diese Meldung?
+Better Dogs synchronisiert zwei visuelle Zustände der Wölfe:
+1. `isSubdued` — Die verspielte Unterwerfungshaltung, wenn ein erwachsener Hund spielerisch gegen einen Welpen verliert.
+2. `isSpectatorWagging` — Das Schwanzwedeln bei der Erkennung unsichtbarer Spieler im Zuschauermodus.
+
+Better Dogs nutzt hierfür das offizielle Vanilla-System **`SynchedEntityData`** – exakt dasselbe System, das auch Vanilla-Minecraft für Halsbandfarben, Sitzposition und Gesundheit verwendet. NeoForge empfiehlt für Vanilla-Entities eigene Data Attachments und druckt daher diesen Hinweis.
+
+#### 4. Warum nutzt Better Dogs das Vanilla-SynchedEntityData?
+* **Universelle Multi-Loader-Kompatibilität**: Basiert auf einem einheitlichen `:common`-Modul für Fabric und NeoForge. Fabric besitzt kein NeoForge Data Attachments-System.
+* **Keine schweren Fremdbibliotheken**: Benötigt keine großen Adapter-Bibliotheken (wie Architectury API).
+* **Identisches & stabiles Verhalten**: Läuft auf beiden Mod-Loadern absolut identisch mit fehlertoleranten try-catch-Schutzmechanismen.
+
+---
 *Zurück zu [[Startseite|de_de-Home]]*

@@ -57,7 +57,37 @@
 * **Désinstallation 100% sûre** : La suppression du mod n'endommagera **jamais** vos mondes et ne causera aucun plantage de registres manquants.
 * **Aucun encombrement de registre** : Le mod n'ajoute aucun type d'entité ni de bloc personnalisé, s'appuyant uniquement sur le `Wolf` vanilla et les objets standards.
 * **Retour au comportement vanilla** : Les loups reprennent fidèlement l'IA vanilla tout en conservant leurs propriétaires, noms et colliers.
-
 ---
 
+## ❓ Foire Aux Questions : Avertissement de Console NeoForge
+
+### Message : "Identified an attempt to add synced data to a foreign entity"
+
+#### 1. Que contient le message dans la console ?
+Au lancement de Better Dogs sous NeoForge (MC 1.20.1, 1.21.1 et 1.21.11), la console affiche :
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+Modders should use syncable data attachments instead, as they do not suffer from potential ID mismatches.
+```
+
+#### 2. S'agit-il d'une erreur ou d'un plantage ?
+**Non. Cet avertissement est 100% inoffensif.**
+* C'est une simple notification de niveau **`WARN`** imprimée **une seule fois** au démarrage.
+* Elle ne provoque **aucun** crash, aucun ralentissement, aucune désynchronisation multijoueur et aucune corruption de sauvegarde.
+
+#### 3. Pourquoi ce message apparaît-il ?
+Better Dogs synchronise deux états visuels des loups :
+1. `isSubdued` — La posture de soumission amicale lorsqu'un loup adulte perd amicalement contre un chiot.
+2. `isSpectatorWagging` — Le remuement de queue lorsqu'un joueur en mode Spectateur s'approche.
+
+Better Dogs utilise le composant officiel de base de Minecraft **`SynchedEntityData`** — le même que le jeu de base utilise pour la couleur des colliers, la posture assise et la santé. NeoForge suggère aux créateurs d'utiliser ses propres Data Attachments sur les entités de base, ce qui génère cet avis.
+
+#### 4. Pourquoi Better Dogs utilise-t-il le système vanilla ?
+* **Compatibilité Multi-Loader Native** : Conçu sur un cœur `:common` partagé entre Fabric et NeoForge. Fabric ne dispose pas des Data Attachments propres à NeoForge.
+* **Aucune bibliothèque tierce encombrante** : Évite d'ajouter des dépendances lourdes (telles qu'Architectury API).
+* **Comportement strictement identique** : Fonctionne de manière stable et fiable sur les deux chargeurs avec protections try-catch.
+
+---
 *Retour à [[Accueil|fr_fr-Home]]*

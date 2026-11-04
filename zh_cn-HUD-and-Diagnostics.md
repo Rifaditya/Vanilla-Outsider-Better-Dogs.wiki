@@ -47,7 +47,11 @@
 ### 原版调试棒 (Debug Stick) 快捷操作
 * **个性循环切换**：手持原版调试棒右键点击狼实体，可按顺序循环切换个性 (`NORMAL` -> `AGGRESSIVE` -> `PACIFIST`)。
 * **体型缩放调节**：潜行 (Shift) + 手持调试棒右键点击狼实体，可循环切换其物理渲染体型缩放比例。
-
 ---
 
+## 📋 控制台诊断与 NeoForge 警告说明
+
+* 有关 NeoForge 安全控制台启动警告的详细说明，请参阅 [[版本兼容性矩阵|zh_cn-Version-Compatibility]]。
+
+---
 *返回 [[首页|zh_cn-Home]]*

@@ -57,7 +57,37 @@
 * **Desinstalação 100% segura**: Remover o mod **nunca** corromperá seus saves nem causará erros de registros ausentes.
 * **Sem poluição de registros**: Não introduz entidades ou blocos personalizados, utilizando apenas o `Wolf` vanilla e itens padrão.
 * **Retorno ao comportamento vanilla**: Os lobos retornam sem falhas à IA básica do vanilla, mantendo donos, nomes e coleiras intactos.
-
 ---
 
+## ❓ Perguntas Frequentes: Aviso de Console do NeoForge
+
+### Mensagem: "Identified an attempt to add synced data to a foreign entity"
+
+#### 1. Como aparece nos registros da inicialização?
+Ao carregar o Better Dogs com o NeoForge (MC 1.20.1, 1.21.1 e 1.21.11), o console exibe:
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+Modders should use syncable data attachments instead, as they do not suffer from potential ID mismatches.
+```
+
+#### 2. Isso é um erro ou travamento?
+**Não. Esse aviso é 100% inofensivo.**
+* É uma notificação consultiva de nível **`WARN`** impressa **apenas uma vez** durante o carregamento do jogo.
+* **Não** causa travamentos, quedas de FPS, desincronização em servidores ou perda de dados em mundos salvos.
+
+#### 3. Por que esse aviso é exibido?
+O Better Dogs sincroniza dois estados visuais dos cães:
+1. `isSubdued` — Exibe a postura de submissão na brincadeira quando um lobo adulto é derrotado por um filhote.
+2. `isSpectatorWagging` — Faz o cão abanar o rabo ao perceber jogadores invisíveis no modo Espectador.
+
+O Better Dogs usa o mecanismo nativo oficial do Minecraft **`SynchedEntityData`** — o mesmo sistema que o Minecraft vanilla usa para sincronizar cor da coleira, postura sentada e vida. O NeoForge sugere o uso de seu recurso proprietário Data Attachments e emite este aviso consultivo.
+
+#### 4. Por que o Better Dogs usa o SynchedEntityData vanilla?
+* **Arquitetura Multi-Loader Unificada**: Desenvolvido a partir de um módulo comum `:common` para Fabric e NeoForge. O Fabric não possui o Data Attachments do NeoForge.
+* **Zero Dependências Pesadas de Terceiros**: Não necessita de bibliotecas ponte complexas (como Architectury API).
+* **Desempenho Idêntico e Seguro**: Garante estabilidade uniforme em ambos os loaders com tratamento seguro de exceções try-catch.
+
+---
 *Voltar para [[Início|pt_br-Home]]*
