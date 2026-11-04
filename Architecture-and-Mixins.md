@@ -1,77 +1,55 @@
-# Architecture & Mixin Injection Points
+# Architecture & Mixins (Minecraft 1.21.11 / Winter Drop)
 
 *[[Home]] / Architecture & Mixins*
 
 ---
 
-## 🏗️ Architecture & Package Layout
-
-**Vanilla Outsider: Better Dogs** strictly adheres to the **1 File, 1 Function Law**. Code logic is decoupled into specialized packages under `net.vanillaoutsider.betterdogs`:
+## 🏛️ Package Organization
 
 ```
 net.vanillaoutsider.betterdogs
-├── BetterDogs.java               # Main entrypoint & GameRules initialization
-├── WolfExtensions.java           # Extension interface for wolf persistent state
-├── WolfPersistentData.java       # NBT/Codec data container for personality & scale
-├── WolfPersonality.java          # Personality enum (NORMAL, AGGRESSIVE, PACIFIST)
-├── ai                            # AI Goal implementations (30 specialized goals)
-│   ├── AggressiveTargetGoal.java
-│   ├── PersonalityFollowOwnerGoal.java
-│   ├── WolfGuardGoal.java
-│   ├── WolfFlankAttackGoal.java
-│   ├── WildWolfTerritorialGoal.java
-│   ├── WolfStormAnxietyGoal.java
-│   └── ...
-├── command                       # Brigadier command registration
-│   └── BetterDogsCommand.java
-├── config                        # Configuration screens & YACL v3 integration
-├── mixin                         # Java Mixin injection suite (25 mixins)
-└── util                          # Math, raycasting, and thread-safe looper utilities
+├── ai/              # AI Goals (Eating, Guarding, Petting, Howling, Vehicles)
+├── config/          # Client config & ModMenu integration
+├── gamerules/       # Dynamic BuiltInRegistries.GAME_RULE registrations
+├── mixin/           # Bytecode Mixin transformers
+└── util/            # Dedicated 1-File 1-Purpose helper utilities
 ```
 
 ---
 
-## 💉 Complete Mixin Target Reference Table (25 Mixins)
+## 🧩 Mixin Injection Breakdown
 
-The mod injects non-intrusive hooks into vanilla Minecraft classes to expand wolf behaviors without breaking compatibility:
-
-| Mixin Class | Target Minecraft Class | Injection Point / Purpose |
-| :--- | :--- | :--- |
-| `AnimalMixin` | `net.minecraft.world.entity.animal.Animal` | Intercepts animal breeding rules for litter size scaling. |
-| `BreedGoalMixin` | `net.minecraft.world.entity.ai.goal.BreedGoal` | Hooks breeding completion to process personality genetics inheritance. |
-| `EntityMixin` | `net.minecraft.world.entity.Entity` | Intercepts bounding box recalculation for custom physical scale rendering. |
-| `HurtByTargetGoalMixin` | `net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal` | Filters retaliation targets based on friendly fire protection rules. |
-| `InstrumentItemMixin` | `net.minecraft.item.InstrumentItem` | Intercepts goat horn usage to broadcast tactical commands to owned wolves. |
-| `NaturalSpawnerMixin` | `net.minecraft.world.level.NaturalSpawner` | Hooks natural spawning weights for `bd_wolf_spawn_multiplier_percent`. |
-| `OwnerHurtByTargetGoalMixin` | `net.minecraft.world.entity.ai.goal.target.OwnerHurtByTargetGoal` | Adjusts owner defense targeting for Pacifist and Aggressive traits. |
-| `OwnerHurtTargetGoalMixin` | `net.minecraft.world.entity.ai.goal.target.OwnerHurtTargetGoal` | Modifies attack target priorities based on wolf personality. |
-| `ServerLevelMixin` | `net.minecraft.server.level.ServerLevel` | Handles level tick listeners for pack howl schedules and storm anxiety. |
-| `ServerPlayerMixin` | `net.minecraft.server.level.ServerPlayer` | Syncs wolf selection and vehicle boarding commands across network. |
-| `ServerPlayerTickMixin` | `net.minecraft.server.level.ServerPlayer` | Manages fast-travel catch-up safety teleportation for owned wolves. |
-| `TamableAnimalMixin` | `net.minecraft.world.entity.TamableAnimal` | Extends tamed entity follow distance ranges and owner teleport logic. |
-| `WalkNodeEvaluatorMixin` | `net.minecraft.world.level.pathfinder.WalkNodeEvaluator` | Implements cliff safety path evaluation (`bd_cliff_safety`). |
-| `WolfAIMixin` | `net.minecraft.world.entity.animal.Wolf` | Registers custom AI goals into the wolf goal selector hierarchy. |
-| `WolfAccessor` | `net.minecraft.world.entity.animal.Wolf` | Accessor interface exposing protected wolf sound and animation triggers. |
-| `WolfBreedingMixin` | `net.minecraft.world.entity.animal.Wolf` | Intercepts wolf feeding and breeding interactions. |
-| `WolfCombatMixin` | `net.minecraft.world.entity.animal.Wolf` | Applies damage, knockback, and sprint speed modifiers during combat. |
-| `WolfGroupMixin` | `net.minecraft.world.entity.animal.Wolf` | Manages wild pack cluster formation and leader assignment. |
-| `WolfGuardMixin` | `net.minecraft.world.entity.animal.Wolf` | Controls Guard Mode state transitions and sentinel patrol anchors. |
-| `WolfInteractMixin` | `net.minecraft.world.entity.animal.Wolf` | Handles Shift+Right-Click interaction triggers (Guard Mode, Adoption). |
-| `WolfMixin` | `net.minecraft.world.entity.animal.Wolf` | Core mixin attaching `WolfExtensions` persistent data container. |
-| `WolfMobMixin` | `net.minecraft.world.entity.Mob` | Modifies mob navigation pathfinding parameters for pack flanking. |
-| `WolfSafetyMixin` | `net.minecraft.world.entity.animal.Wolf` | Prevents accidental friendly fire damage from owner sweeping attacks. |
-| `WolfSocialMixin` | `net.minecraft.world.entity.animal.Wolf` | Implements territorial rivalry, pack wars, and group howl triggers. |
-| `WolfSpawnMixin` | `net.minecraft.world.entity.animal.Wolf` | Assigns random personality traits and scale factors upon initial spawn. |
-
-> [!TIP]
-> ☕ **Surgical Mixin architecture with zero overwrite baggage:** By injecting non-intrusively into vanilla AI goal selectors and bounding box calculations, Better Dogs preserves flawless compatibility with other mob overhaul mods. If you appreciate clean bytecode engineering, considering supporting my work on [Ko-fi](https://ko-fi.com/dasikigaijin)!
+| Mixin Class | Target Class | Injection Point | Purpose |
+| :--- | :--- | :--- | :--- |
+| `WolfEntityMixin` | `net.minecraft.world.entity.animal.wolf.Wolf` | `initGoals`, `addAdditionalSaveData`, `readAdditionalSaveData`, `createAttributes` | Personality state, NBT persistence, `Attributes.SCALE` registration |
+| `WolfInteractMixin` | `Wolf` | `mobInteract` (HEAD) | Shift+Paper adoption, Shift+Bone guard mode, Shift+Stick vehicle riding |
+| `WolfAttackMixin` | `Wolf` | `doHurtTarget` | Aggressive bonus damage, Pacifist weakness penalty |
+| `WolfDamageMixin` | `Wolf` | `hurt` | Defense calculations, combat panic, low-health fleeing |
+| `WolfBreedMixin` | `Wolf` | `spawnChildFromBreeding` | Multi-puppy litters ($1\text{ to }4$), inheritance |
+| `WolfSafetyMixin` | `Wolf` | `customServerAiStep` | Non-allocating cliff edge & thermal hazard detection |
+| `GoatHornItemMixin` | `GoatHornItem` | `use` | Acoustic tactical command broadcast |
+| `ServerPlayerMixin` | `ServerPlayer` | `disconnect` | Player session cleanup |
+| `PlayerInteractEntityMixin` | `ServerGamePacketListenerImpl` | Interaction hooks | General debounce & interaction validation |
 
 ---
 
-## ⚡ Thread Safety & Performance Constraints
+## 🌐 Multi-Loader Entity Synchronization (:common)
 
-* **Non-Blocking Loopers**: All spatial scans (such as pack leader detection and creeper raycasting) execute asynchronously or are throttled via interval tick gates, preventing main-thread server lag spikes.
-* **Single-Function Cohesion**: Each AI goal (e.g. `WolfFlankAttackGoal`, `WolfGuardGoal`) handles strictly one behavioral responsibility, prioritizing clean execution paths over monolithic loop structures.
+In multi-loader anchors (**Minecraft 1.20.1, 1.21.1, and 1.21.11**), Better Dogs maintains an architectural commitment to **Zero 3rd-Party Runtime Bloat**:
+
+### Why Vanilla SynchedEntityData is Used
+* Rather than binding to loader-specific data attachments (such as NeoForge Data Attachments or Fabric Data Attachments) or introducing third-party API dependencies (like Architectury), Better Dogs registers two entity data accessors directly on vanilla `Wolf` in `:common`:
+  ```java
+  @Unique
+  private static final EntityDataAccessor<Boolean> BETTERDOGS$DATA_SUBDUED =
+      SynchedEntityData.defineId(Wolf.class, EntityDataSerializers.BOOLEAN);
+
+  @Unique
+  private static final EntityDataAccessor<Boolean> BETTERDOGS$DATA_SPECTATOR_WAGGING =
+      SynchedEntityData.defineId(Wolf.class, EntityDataSerializers.BOOLEAN);
+  ```
+* **NeoForge Advisory Notice**: NeoForge’s sync worker emits an informational `[modloading-sync-worker/WARN]` when registering synched data on foreign entities. This is safe, expected, and non-fatal.
+* **Fail-Safe Try-Catch Gating**: Reads and writes to these accessors are enclosed in guarded exception handlers with local fallback variables, guaranteeing that entity ticking never crashes even during abnormal classloading transitions.
 
 ---
 

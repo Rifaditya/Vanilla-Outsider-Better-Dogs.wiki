@@ -26,8 +26,6 @@
 | **Favorite Treat** | `betterdogs.jade.treat` | Displays the discovered favorite treat item for the targeted wolf. |
 | **Dynamic Health Bar** | `config.jade.plugin_vanilla-outsider-better-dogs.wolf_health` | Renders accurate max health bars accounting for personality HP bonuses. |
 
-> ☕ *Solo Dev Note: Integrating zero-allocation Jade and Wthit tooltips allows players to inspect companion genetics and guard coordinates at a glance without cluttering the screen. If you love clean diagnostic ergonomics, tipping on [Ko-fi](https://ko-fi.com/dasikigaijin) helps support my ongoing UI maintenance!*
-
 ---
 
 ## ✨ Visual Particles & Alarm Densities
@@ -50,6 +48,24 @@ When debugging is enabled via `/gamerule betterdogs:bd_debugging true`, server a
 ### Vanilla Debug Stick Shortcut
 * **Personality Cycling**: Right-clicking a wolf with a vanilla **Debug Stick** cycles its personality trait (`NORMAL` -> `AGGRESSIVE` -> `PACIFIST`).
 * **Scale Cycling**: Shift+Right-clicking a wolf with a Debug Stick cycles its physical rendering scale.
+
+---
+
+## 📋 Console Diagnostics & Multi-Loader Startup Notices
+
+### NeoForge Advisory Notice: "Identified an attempt to add synced data to a foreign entity"
+
+When launching Better Dogs on NeoForge (**MC 1.20.1, 1.21.1, and 1.21.11**), NeoForge's sync worker logs a one-time advisory notice:
+```text
+[modloading-sync-worker/WARN]: Identified an attempt to add synced data to a foreign entity: this is highly discouraged.
+Entity class: net.minecraft.world.entity.animal.wolf.Wolf
+Mixins into entity class: net.vanillaoutsider.betterdogs.mixin.WolfMixin
+```
+
+* **Severity**: `WARN` (harmless developer advisory, printed once on startup).
+* **Does it cause issues?**: No. It is not an error or crash. Wolves synchronize and behave properly on both singleplayer and multiplayer servers.
+* **Why does it appear?**: Better Dogs synchronizes visual defeated postures (`isSubdued`) and Spectator-mode wagging (`isSpectatorWagging`) using vanilla Minecraft's universal `SynchedEntityData`. This allows the exact same `:common` module code to execute seamlessly on both Fabric and NeoForge with zero third-party dependencies.
+* **Full Technical FAQ**: See [[Version Compatibility & Lifecycle Policy|Version-Compatibility]] for detailed multi-loader documentation.
 
 ---
 
